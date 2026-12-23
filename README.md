@@ -20,13 +20,13 @@ Please support and follow the original project:
 ## Latest Release
 
 <!-- latest-release:start -->
-**Super Shadowmount Plus FLZ 1.7beta13a by @FLZZilla**
+**Super Shadowmount Plus FLZ 1.17beta13b by @FLZZilla**
 
-- Release: `1.7beta13a-ssmplusflz-r22`
+- Release: `1.17beta13b-ssmplusflz-r23`
 - Published: `2026-12-23`
 - Binary: `supershadowmountplusflz.elf`
-- SHA-256: `de56923e0d2432a8296de715993b10ee1aea94b5ff7189fefd8796e5c1ce46ed`
-- Download: https://github.com/z3r3lkio/SSMPlusFLZ-Releases/releases/tag/1.7beta13a-ssmplusflz-r22
+- SHA-256: `13acea534512a20cf087afd95c3c406868f159f38b7e22a81e60d7af1204e3e3`
+- Download: https://github.com/z3r3lkio/SSMPlusFLZ-Releases/releases/tag/1.17beta13b-ssmplusflz-r23
 
 <!-- latest-release:end -->
 
